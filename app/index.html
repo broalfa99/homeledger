@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger · Dashboard</title>
+<meta name="description" content="HomeLedger — a small, private household budget site. Plan the month, track every payment, pay the bills on time and watch the savings grow.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/dashboard" aria-label="HomeLedger home">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span class="brand-text"><strong>HomeLedger</strong><span id="brand-name">The Alvarez Family</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a data-nav href="#/dashboard">Dashboard</a>
+      <a data-nav href="#/budget">Budget</a>
+      <a data-nav href="#/transactions">Transactions</a>
+      <a data-nav href="#/bills">Bills</a>
+      <a data-nav href="#/goals">Savings goals</a>
+      <a data-nav href="#/reports">Reports</a>
+      <a data-nav href="#/settings">Settings</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p><strong>HomeLedger</strong> — the Alvarez family budget, November 2026. All figures are sample data for this household; your own entries are kept in this browser and never leave it.</p>
+  <p><a href="#/dashboard">Dashboard</a> · <a href="#/budget">Budget</a> · <a href="#/transactions">Transactions</a> · <a href="#/bills">Bills</a> · <a href="#/goals">Savings goals</a> · <a href="#/reports">Reports</a> · <a href="#/settings">Settings</a></p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
